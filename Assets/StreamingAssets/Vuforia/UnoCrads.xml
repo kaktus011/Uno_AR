@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="yellowplus2" size="0.090000 0.067500" />
+    <ImageTarget name="unoredskipturn" size="0.090000 0.067500" />
+    <ImageTarget name="unogreenreverse" size="0.090000 0.067500" />
+    <ImageTarget name="uno4" size="0.090000 0.137903" />
+  </Tracking>
+</QCARConfig>
